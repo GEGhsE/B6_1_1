@@ -947,8 +947,7 @@ var 유형이모지 = { 장소:'📍', 여정:'🚶', 견문:'👀', 감상:'�
 
 var DEMO = {
   ok: true, appName: '기행문 글쓰기 공방',
-  roster: [ {no:'1',name:'김하늘'},{no:'2',name:'이바다'},{no:'3',name:'박초록'},
-            {no:'4',name:'최구름'},{no:'5',name:'정노을'},{no:'6',name:'한별이'} ],
+  roster: (function(){ var a=[]; for(var i=1;i<=30;i++) a.push({no:String(i), name:'학생'+i}); return a; })(),
   problems: [
     {no:'1',kind:'시간',text:'이 물수리는 스코틀랜드로부터 온 힘을 다해 날아왔다.',choices:[],answer:'과거',why:'‘날아왔다’의 ‘-았-’이 이미 지나간 일을 나타내요. 과거는 ‘-았-/-었-’으로 표현해요.'},
     {no:'2',kind:'시간',text:'물수리는 물고기를 잡기 위해 바다 위를 날아다닌다.',choices:[],answer:'현재',why:'‘날아다닌다’의 ‘-ㄴ-’이 지금 일어나는 일을 나타내요. 현재는 ‘-는-/-ㄴ-’으로 표현해요.'},
